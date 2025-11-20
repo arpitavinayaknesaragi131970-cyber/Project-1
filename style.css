@@ -1,0 +1,97 @@
+body {
+  background-color: #0a192f;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0b2239 !important;
+}
+.nav-link {
+  color: #fff !important;
+  margin-left: 15px;
+  transition: all 0.3s;
+}
+.nav-link:hover {
+  color: #00e5ff !important;
+  transform: scale(1.1);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(120deg, #001d3d, #003566);
+  min-height: 100vh;
+  padding-top: 120px;
+}
+.hero-img {
+  max-width: 85%;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* About */
+.about-section {
+  background-color: #0b2239;
+  border-top-left-radius: 80px;
+  border-bottom-right-radius: 80px;
+}
+
+/* Service Cards */
+.service-card {
+  background-color: #13293d;
+  border: 2px solid transparent;
+  color: white;
+  border-radius: 12px;
+  transition: all 0.4s ease;
+}
+.service-card:hover {
+  background-color: #00e5ff;
+  color: #000;
+  transform: translateY(-10px);
+}
+
+/* Departments */
+.departments-section {
+  background: linear-gradient(120deg, #003566, #001d3d);
+}
+.dept-card {
+  background: #0b2239;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.dept-card:hover {
+  background-color: #00e5ff;
+  color: #000;
+  transform: scale(1.1);
+}
+
+/* Accordion Buttons */
+.accordion-button:not(.collapsed) {
+  color: #00e5ff;
+  background-color: #001d3d;
+}
+
+/* Contact */
+.contact-section {
+  background-color: #0b2239;
+  border-top-left-radius: 80px;
+  border-bottom-right-radius: 80px;
+}
+form input, form textarea {
+  border: 2px solid #00e5ff;
+  border-radius: 8px;
+}
+form input:focus, form textarea:focus {
+  box-shadow: 0 0 10px #00e5ff;
+  outline: none;
+}
+
+/* Footer */
+.footer {
+  background-color: #001d3d;
+}

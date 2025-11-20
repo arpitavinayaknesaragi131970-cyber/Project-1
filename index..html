@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCare Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 🌐 NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-lg">
+    <div class="container">
+      <a class="navbar-brand fs-3 fw-bold text-info" href="#">NovaCare</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#departments">Departments</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🩺 HERO SECTION -->
+  <section id="home" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-white">
+          <h1 class="display-4 fw-bold mb-3">Modern Healthcare at NovaCare</h1>
+          <p class="lead mb-4">We combine compassion, technology, and expertise to care for you and your family.</p>
+          <a href="#contact" class="btn btn-info btn-lg">Book Appointment</a>
+        </div>
+        <div class="col-lg-6 text-center mt-4 mt-lg-0">
+          <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png" class="img-fluid hero-img" alt="Doctor Illustration">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 💡 ABOUT SECTION -->
+  <section id="about" class="about-section text-center text-lg-start">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <img src="hospital.jpg" class="img-fluid rounded shadow-lg" alt="Hospital">
+        </div>
+        <div class="col-lg-6">
+          <h2 class="fw-bold text-info mb-3">About NovaCare</h2>
+          <p class="text-light fs-5">NovaCare Hospital is a world-class healthcare institution focused on innovation and patient well-being. We offer the best medical care through experienced doctors and cutting-edge technology.</p>
+          <ul class="list-unstyled text-light">
+            <li>⚕️ 24/7 Emergency Response</li>
+            <li>🧬 Advanced Diagnostics</li>
+            <li>💊 On-site Pharmacy</li>
+            <li>❤️ Patient-Centered Care</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🧠 SERVICES GRID -->
+  <section id="services" class="services-section text-center py-5">
+    <div class="container">
+      <h2 class="text-info fw-bold mb-5">Our Core Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="service-card p-4">
+            <h4>Emergency Unit</h4>
+            <p>24/7 Emergency response team ready to provide immediate medical attention.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card p-4">
+            <h4>Cardiology</h4>
+            <p>Comprehensive heart care with advanced monitoring and treatments.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="service-card p-4">
+            <h4>Neurology</h4>
+            <p>Top-tier neurological diagnosis and surgical expertise with compassion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🏨 DEPARTMENTS (GRID) -->
+  <section id="departments" class="departments-section text-center text-white py-5">
+    <div class="container">
+      <h2 class="text-info fw-bold mb-5">Our Departments</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="dept-card p-3">Orthopedics</div>
+        </div>
+        <div class="col-md-3">
+          <div class="dept-card p-3">Pediatrics</div>
+        </div>
+        <div class="col-md-3">
+          <div class="dept-card p-3">Dermatology</div>
+        </div>
+        <div class="col-md-3">
+          <div class="dept-card p-3">Radiology</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ❓ FAQ (ACCORDION) -->
+  <section id="faq" class="faq-section py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-info text-center fw-bold mb-4">Frequently Asked Questions</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item bg-dark border-info">
+          <h2 class="accordion-header">
+            <button class="accordion-button bg-dark text-white" data-bs-toggle="collapse" data-bs-target="#q1">
+              How do I schedule an appointment?
+            </button>
+          </h2>
+          <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body text-light">
+              You can call our reception or book directly via our contact form below.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item bg-dark border-info">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed bg-dark text-white" data-bs-toggle="collapse" data-bs-target="#q2">
+              Is 24/7 emergency care available?
+            </button>
+          </h2>
+          <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body text-light">
+              Yes, NovaCare provides 24-hour emergency and trauma services.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📞 CONTACT -->
+  <section id="contact" class="contact-section py-5">
+    <div class="container text-center">
+      <h2 class="text-info fw-bold mb-4">Get in Touch</h2>
+      <form class="mx-auto w-75 shadow-lg p-4 bg-white rounded">
+        <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+        <input type="email" class="form-control mb-3" placeholder="Email Address" required>
+        <textarea class="form-control mb-3" rows="4" placeholder="Message"></textarea>
+        <button class="btn btn-info w-100">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ⚫ FOOTER -->
+  <footer class="footer bg-dark text-center text-light py-3">
+    <p class="mb-0">&copy; 2025 NovaCare Hospital | Excellence in Healthcare 🌐</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
